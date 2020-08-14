@@ -2,5 +2,5 @@
 
 Esta wiki está enfocada en tratar temas técnicos de Latino, aquí una lista del contenido:
 
+* [[¿Cómo colaborar?]]
 * ¿Cómo compilar Latino?
-* ¿Cómo colaborar?
