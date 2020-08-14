@@ -18,4 +18,4 @@ Cuando abre Visual Studio tendremos a nuestro lado un panel llamado **Solution E
 
 En caso de no producirse ningún error, la compilación estaría guardada en la siguiente dirección:
 
-C:\tu-direccion-al-repositorio\Latino\build\src\Debug\latino.exe
+**C:\tu-direccion-al-repositorio\Latino\build\src\Debug\latino.exe**
