@@ -1,3 +1,5 @@
 # Indice
 * [[Home]]
-* [[¿Cómo contribuir?]]
+* [[¿Cómo colaborar?]]
+* [[¿Cómo compilar Latino?]]
+  * [[Compilar en MS-Windows]]
