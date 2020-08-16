@@ -16,12 +16,12 @@ Tener instalado **CMake** y **visual Studio**.
 
 ---
 
-Una vez tengas todo instalado, solo descargas el repositorio de GitHub y con CMake creas una **solución(proyecto)** para Visual Studio. Esta solución la puedes crear dentro de la carpeta del repositorio en una carpeta a la que puedes llamar "build"
+1. Una vez tengas todo instalado, solo descargas el repositorio de GitHub y con CMake creas una **solución(proyecto)** para Visual Studio. Esta solución la puedes crear dentro de la carpeta del repositorio en una carpeta a la que puedes llamar "build"
 
-ya cuando tengas la solución creada, ejecutas el archivo **latino.sln** que esta dentro de la carpeta que acabaste de crear llamada "build"
+1. ya cuando tengas la solución creada, ejecutas el archivo **latino.sln** que esta dentro de la carpeta que acabaste de crear llamada "build"
 
-Cuando abre Visual Studio tendremos a nuestro lado un panel llamado **Solution Explorer** ahí damos clic derecho a la solución llamada **latino** y seleccionas la primera opción la cual es "Build" y ¡listo!
+1. Cuando abre Visual Studio tendremos a nuestro lado un panel llamado **Solution Explorer** ahí damos clic derecho a la solución llamada **latino** y seleccionas la primera opción la cual es "Build" y ¡listo!
 
-En caso de no producirse ningún error, la compilación estaría guardada en la siguiente dirección:
+1. En caso de no producirse ningún error, la compilación estaría guardada en la siguiente dirección:
 
-**C:\tu-direccion-al-repositorio\Latino\build\src\Debug\latino.exe**
+> **C:\tu-direccion-al-repositorio\Latino\build\src\Debug\latino.exe**
