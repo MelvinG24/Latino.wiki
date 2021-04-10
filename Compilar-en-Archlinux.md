@@ -1,8 +1,13 @@
-Para compilar en Archlinux y Manjaro, estos son los pasos a seguir:
+Para compilar Latino en ArchLinux y Manjaro, primero abrimos la consola (Terminal) y ejecutamos los siguientes comandos:
 
-Abrimos la terminal y escribimos los siguientes comandos:
-* `$ sudo pacman -Syu`
-* `$ sudo pacman -S base-devel`
-* `$ git clone https://github.com/MelvinG24/Latino`
-* `$ cd Latino/`
-* `$ sudo ./gcc_compilar.sh`
+- `sudo pacman -Syu`
+- `sudo pacman -S base-devel`
+
+Una vez concluido esto, pasamos a instalar propiamente Latino en nuestro sistema
+
+- `cd ~`
+- `sudo git clone https://github.com/lenguaje-latino/latino-core`
+- `cd latino-core`
+- `sudo ./gcc_compilar.sh`
+
+… y listo! para ejecutar Latino solo escribimos en nuestra terminal el comando latino
